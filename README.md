@@ -30,6 +30,17 @@
 
 ---
 
+### 🔭 What I'm Building Now
+
+- 🧪 **[ai-ml-test-lab](https://github.com/mashalhadi-dev/ai-ml-test-lab)** — one small AI/ML or Data Engineering experiment every day, with tests and notes. Learning in public, one commit at a time.
+- 🌱 **Open source** — contributing to the frameworks I use. Latest: a documentation fix for [SvelteKit](https://github.com/sveltejs/kit/pull/18064) clarifying `beforeNavigate` unload behaviour.
+- 🏗️ **Agency systems** — building reliable systems for client work: web apps, intelligent backends, and automation.
+- 🎯 **2027 goals** — a proper agency system and a complete AI/ML test system of my own by January 2027.
+
+> I learn by building, test what I build, and write down what I learn.
+
+---
+
 ### 🏆 Certifications & Achievements
 <p align="left">
   <img src="https://img.shields.io/badge/Google%20AI-Certified%20Developer-4285F4?style=for-the-badge&logo=google&logoColor=white" />
