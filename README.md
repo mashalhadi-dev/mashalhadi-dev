@@ -11,6 +11,8 @@
 Clear ownership. Scoped permissions. Human approval where it matters.<br/>
 Evidence you can audit after the fact.
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=700&color=F87171&center=true&width=760&lines=%24+who+owns+the+yes%3F;%24+agent.audit%28%29+--evidence+sealed;%24+permissions.scoped%28%29+--owner+assigned" alt="Terminal: who owns the yes, agent audit evidence sealed, permissions scoped owner assigned" />
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-www.mashalhadi.work-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.mashalhadi.work)
 [![Email](https://img.shields.io/badge/Email-hello%40mashalhadi.online-7F1D1D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@mashalhadi.online)
 [![X](https://img.shields.io/badge/X-%40psytech__hadi-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/psytech_hadi)
@@ -22,9 +24,12 @@ Evidence you can audit after the fact.
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" alt="" width="100%" />
 
 ## 🛡️ What I build
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" width="320" />
+
 
 | | |
 | --- | --- |
@@ -36,9 +41,13 @@ Evidence you can audit after the fact.
 > **The question I ask every agent system:** *Who owns the yes?*
 > If nobody can name the owner of an approval, the approval does not exist.
 
+<br clear="right" />
+
 ---
 
-## ✅ Proof, not promises
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:111827,100:7F1D1D&height=60&section=header&text=Proof%2C%20not%20promises&fontSize=28&fontColor=F9FAFB&animation=twinkling" alt="Proof, not promises" width="100%" />
+</div>
 
 | Work | Status |
 | --- | --- |
@@ -52,7 +61,9 @@ Evidence you can audit after the fact.
 
 ---
 
-## 🚀 Featured repos
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:7F1D1D,100:111827&height=60&text=Featured%20Repos&fontSize=26&fontColor=F9FAFB&animation=fadeIn" alt="Featured repos" width="100%" />
+</div>
 
 ### 🛡️ [governance-skills](https://github.com/mashalhadi-dev/governance-skills)
 
@@ -83,7 +94,9 @@ bias–variance, and more. Each day ships with tests, not just notes.
 
 ---
 
-## 📊 GitHub in numbers
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:111827,100:7F1D1D&height=80&text=GitHub%20in%20Numbers&fontSize=26&fontColor=F9FAFB&animation=fadeIn" alt="GitHub in numbers" width="100%" />
+</div>
 
 <div align="center">
 
@@ -101,7 +114,9 @@ bias–variance, and more. Each day ships with tests, not just notes.
 
 ---
 
-## 🧰 Stack
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=egg&color=0:7F1D1D,100:111827&height=70&text=Stack&fontSize=26&fontColor=F9FAFB&animation=scaleIn" alt="Stack" width="100%" />
+</div>
 
 **Languages & AI**
 
@@ -126,7 +141,7 @@ bias–variance, and more. Each day ships with tests, not just notes.
 **Focus areas:** AI governance · agent security · evals & audit trails ·
 tool permissions · MCP · data engineering
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" alt="" width="100%" />
 
 ## 📬 Let's talk
 
